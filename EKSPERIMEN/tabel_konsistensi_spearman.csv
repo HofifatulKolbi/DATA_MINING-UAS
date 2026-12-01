@@ -1,0 +1,9 @@
+pola,tingkat,rho,terbaik_rekonstruksi,terbaik_prediksi,sama
+block,0.1,0.5,KNN,KNN,True
+block,0.2,-0.5,Interpolasi Linear,KNN,False
+block,0.3,-0.5,Interpolasi Linear,KNN,False
+block,0.4,-1.0,Interpolasi Linear,KNN,False
+scattered,0.1,-1.0,Interpolasi Linear,KNN,False
+scattered,0.2,-1.0,Interpolasi Linear,KNN,False
+scattered,0.3,-1.0,Interpolasi Linear,KNN,False
+scattered,0.4,-1.0,Interpolasi Linear,KNN,False
